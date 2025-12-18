@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Login Form</title>
+    <style>
+
+    .login-box {
+            width: 300px;
+            margin: 100px auto;
+            padding: 20px;
+            background-color: rgb(65, 130, 74);
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgb(68, 16, 111);
+        }
+
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: rgb(33, 68, 65);
+            color: rgb(75, 174, 47);
+            border: none;
+            
+        }
+        </style>
+</head>
+
+<body>
+    <div class="login-box">
+    <h2>Login Form Validation</h2>
+    <label> Enter Email Id </label> 
+    <br>
+
+    <input type="email" id="x">
+    <br>
+
+    <label>Enter Password</label>
+    <br>
+    <input type="password" id="y">
+    <br>
+
+    <button onclick="check()">Login</button>
+    
+     <p id="message"></p>
+    </div>
+
+    <script>
+     function check()
+        {
+            var emailid = document.getElementById("x").value;
+            var password = document.getElementById("y").value;
+        
+
+        if (emailid ==''|| password =='')
+        {
+            document.getElementById("message").innerHTML = "Please Enter Passworrd";
+        }
+        else if (password.length < 6)
+        {
+            document.getElementById("message").innerHTML = "password must be at least 6 characters long";
+        }
+         else
+         {
+            document.getElementById("message").innerHTML = "Login Successful....";
+         }
+
+        }
+    </script>
+    <style>
+    body {
+        background-color: rgb(33, 68, 65);
+    }
+</style>
+
+</body>
+</html>
